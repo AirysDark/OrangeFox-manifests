@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- Define remote -->
+  <remote name="github" fetch="https://github.com/AirysDark/" />
+
+  <!-- Default revision/branch -->
+  <default revision="fox_11.0" remote="github" sync-j="2"/>
+
+  <!-- Core OrangeFox repos mirrored to GitHub -->
+  <project name="OrangeFox-frameworks-base.git" path="frameworks/base" revision="fox_11.0"/>
+  <project name="OrangeFox-system-core.git" path="system/core" revision="fox_11.0"/>
+  <project name="OrangeFox-frameworks-native.git" path="frameworks/native" revision="fox_11.0"/>
+  <project name="OrangeFox-system-bsp.git" path="system/bsp" revision="fox_11.0"/>
+  <project name="OrangeFox-build.git" path="build" revision="fox_11.0"/>
+  <project name="OrangeFox-external-repos.git" path="external" revision="fox_11.0"/>
+  <project name="OrangeFox-tools.git" path="tools" revision="fox_11.0"/>
+
+  <!-- Optional: Add any other mirrored OrangeFox repos required by fox_11.0 -->
+</manifest>

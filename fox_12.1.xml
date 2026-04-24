@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- Remote pointing to your GitHub organization -->
+  <remote name="github" fetch="https://github.com/AirysDark/" />
+
+  <!-- Default settings for all projects -->
+  <default revision="fox_12.1" remote="github" sync-j="2" />
+
+  <!-- Core OrangeFox repositories (mirrored) -->
+  <project name="OrangeFox-frameworks-base.git" path="frameworks/base" revision="fox_12.1"/>
+  <project name="OrangeFox-frameworks-native.git" path="frameworks/native" revision="fox_12.1"/>
+  <project name="OrangeFox-system-core.git" path="system/core" revision="fox_12.1"/>
+  <project name="OrangeFox-system-extras.git" path="system/extras" revision="fox_12.1"/>
+  <project name="OrangeFox-system-sepolicy.git" path="system/sepolicy" revision="fox_12.1"/>
+  <project name="OrangeFox-build.git" path="build" revision="fox_12.1"/>
+  <project name="OrangeFox-external-minzip.git" path="external/minzip" revision="fox_12.1"/>
+  <project name="OrangeFox-external-libs.git" path="external/libs" revision="fox_12.1"/>
+  <project name="OrangeFox-frameworks-telephony.git" path="frameworks/telephony" revision="fox_12.1"/>
+  <project name="OrangeFox-packages-apps-Settings.git" path="packages/apps/Settings" revision="fox_12.1"/>
+  <project name="OrangeFox-packages-apps-TreblePrep.git" path="packages/apps/TreblePrep" revision="fox_12.1"/>
+  
+  <!-- Add other OrangeFox repos as needed -->
+</manifest>

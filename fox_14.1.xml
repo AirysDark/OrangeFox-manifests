@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <!-- Remote for all mirrored OrangeFox repos -->
+    <remote name="github" fetch="https://github.com/AirysDark/" />
+
+    <!-- Default settings -->
+    <default revision="fox_14.1" remote="github" sync-j="4"/>
+
+    <!-- Core OrangeFox repositories -->
+    <project name="OrangeFox-build.git" path="build" revision="fox_14.1"/>
+    <project name="OrangeFox-frameworks-base.git" path="frameworks/base" revision="fox_14.1"/>
+    <project name="OrangeFox-frameworks-native.git" path="frameworks/native" revision="fox_14.1"/>
+    <project name="OrangeFox-system-core.git" path="system/core" revision="fox_14.1"/>
+    <project name="OrangeFox-system-extras.git" path="system/extras" revision="fox_14.1"/>
+    <project name="OrangeFox-system-sepolicy.git" path="system/sepolicy" revision="fox_14.1"/>
+    <project name="OrangeFox-hardware-libhardware.git" path="hardware/libhardware" revision="fox_14.1"/>
+    <project name="OrangeFox-vendor.git" path="vendor" revision="fox_14.1"/>
+
+    <!-- Add additional mirrored OrangeFox repos here as needed -->
+    <!-- Device tree will be supplied separately at runtime -->
+</manifest>
